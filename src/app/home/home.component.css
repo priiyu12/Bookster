@@ -1,0 +1,90 @@
+/* Background Styling */
+body {
+    /* background-image: url('https://images.pexels.com/photos/2908984/pexels-photo-2908984.jpeg?cs=srgb&dl=pexels-technobulka-2908984.jpg&fm=jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #fff; */
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+
+
+/* Book List Styling */
+.book-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+/* Individual Book Card */
+.book-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    width: calc(20% - 20px); /* 5 books per line */
+    text-align: center;
+}
+
+/* Book Image */
+.book-img {
+    width: 140px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.book-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.book-img:hover {
+    transform: scale(1.05);
+}
+
+/* Book Info */
+.book-info {
+    color: black;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* View Details Button Styling */
+.btn-view-details {
+    background-color: #018bf5fa;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-view-details:hover {
+    background-color: #018bf5fa;
+}
+
+/* Navbar Styling */
+.navbar {
+    padding: 5px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Footer */
+.footer {
+    background: #018bf5fa;
+    font-size: 14px;
+}

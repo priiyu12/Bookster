@@ -1,0 +1,26 @@
+<div class="container mt-5">
+    <div class="book-details">
+        <!-- Left: Book Image -->
+        <div class="book-img-container">
+            <img [src]="book.imageUrl" class="book-img img-fluid rounded shadow-lg" alt="{{ book.title }}">
+        </div>
+
+        <!-- Right: Book Details and Description -->
+        <div class="book-content">
+            <!-- Book Details -->
+            <div class="book-info">
+                <h2 class="book-title">{{ book.title }}</h2>
+                <h5 class="book-author">by {{ book.author }}</h5>
+                <p class="book-published"><strong>Published:</strong> {{ book.published }}</p>
+            </div>
+
+            <!-- Description -->
+            <div class="book-description">
+                <h4>Description:</h4>
+                <p>{{ book.description }}</p>
+                <p class="enjoyed-text">Enjoyed what you read about the book? To get your own copy, you can head on to Amazon.</p>
+                <a [href]="book.purchaseLink" target="_blank" class="btn btn-warning mt-3">Buy Now</a>
+            </div>
+        </div>
+    </div>
+</div>

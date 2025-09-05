@@ -1,0 +1,74 @@
+/* Developer List Styling */
+.developer-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+/* Individual Developer Tile */
+.developer-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    width: calc(25% - 20px); /* 4 tiles per line */
+    text-align: center;
+}
+
+/* Developer Image */
+.developer-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+.developer-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.developer-img:hover {
+    transform: scale(1.05);
+}
+
+/* Developer Info */
+.developer-info {
+    color: black;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Additional Contact Content */
+.contact-content {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.contact-content a {
+    color: #ff6f61;
+    text-decoration: none;
+}
+
+.contact-content a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+    background: #018bf5fa;
+    font-size: 14px;
+}

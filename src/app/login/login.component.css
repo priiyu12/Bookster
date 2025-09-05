@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+  }
+  
+  
+  
+  .login-container {
+    background-image: url('https://images.pexels.com/photos/2908984/pexels-photo-2908984.jpeg?cs=srgb&dl=pexels-technobulka-2908984.jpg&fm=jpg'); /* Bookshelf background */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+  }
+  
+  .login-box {
+    background: rgba(255, 248, 220, 0.9); /* Soft beige background */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+  }
+  
+  h5 {
+    color: #5A3E1B;
+    margin-bottom: 10px;
+  }
+  h2 {
+    color: #5A3E1B;
+    margin-bottom: 10px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 2px;
+    font-weight: bold;
+    color: #5A3E1B;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D4A373;
+    border-radius: 5px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.8);
+    margin-bottom: 0px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #8B5E3C;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background: #5A3E1B;
+  }
+  

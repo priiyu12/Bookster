@@ -1,0 +1,103 @@
+/* Book Details Container */
+.book-details {
+  border-radius: 12px;
+  padding: 25px;
+  margin: 0 auto; /* Center the container */
+  display: flex; /* Use flexbox for layout */
+}
+
+/* Book Image Container */
+.book-img-container {
+  width: 24%; /* Adjust width as needed */
+}
+
+/* Book Image */
+.book-img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Book Content (Details + Description) */
+.book-content {
+  width: 70%; /* Adjust width as needed */
+}
+
+/* Book Title */
+.book-title {
+  font-weight: bold;
+  color: #222;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 5px; /* Reduced gap */
+}
+
+/* Book Author */
+.book-author {
+  font-size: 18px;
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 5px; /* Reduced gap */
+}
+
+/* Published Date */
+.book-published {
+  font-size: 16px;
+  color: #444;
+  margin-top: 0;
+  margin-bottom: 50px; /* Space above description */
+}
+
+/* Description */
+.book-description {
+  font-size: 19px;
+  line-height: 1.7;
+  text-align: left; /* Align description text to the left */
+  color: #444;
+  /* background: #f9f9f9; /* Optional: Add a background for better visibility */
+  /* padding: 15px;  */
+  /* border-radius: 10px; */
+  /* box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1); */
+}
+
+.book-description h4 {
+  margin-bottom: 0px; /* Small gap below the heading */
+}
+
+.book-description p {
+  margin-top: 0px; /* Small gap above the paragraph */
+}
+
+/* Enjoyed Text */
+.enjoyed-text {
+  font-size: 18px;
+  margin-bottom: 5px; /* Space below the text */
+}
+
+/* Buy Now Button */
+.btn-warning {
+  background-color: #018bf5fa; /* Yellow color */
+  border: none;
+  color: black;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 5px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .book-details {
+      flex-direction: column; /* Stack sections vertically on smaller screens */
+  }
+
+  .book-img-container, .book-content {
+      width: 100%; /* Full width on smaller screens */
+      margin-right: 0; /* Remove margin */
+  }
+  
+
+}
